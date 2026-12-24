@@ -1,17 +1,24 @@
 
 
-\<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:24245C,100:0077FF&height=220&section=header&text=NIKILSHEWON&fontSize=55&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=GAME%20DEVELOPER%20%7C%20SOFTWARE%20DEVELOPER&descAlignY=58&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:09090F,50:24245C,100:0077FF\&height=220\&section=header\&text=NIKILSHEWON\&fontSize=55\&fontColor=ffffff\&fontAlignY=38\&animation=fadeIn\&desc=GAME%20DEVELOPER%20%7C%20SOFTWARE%20DEVELOPER\&descAlignY=58\&descSize=16)" width="100%" />
+<div align="center">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;Game+Development+Enthusiast;Building+Interactive+Experiences;Learning.+Creating.+Improving](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=21\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=Welcome+to+my+GitHub!;Game+Development+Enthusiast;Building+Interactive+Experiences;Learning.+Creating.+Improving)." alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:24245C,100:0077FF&height=220&section=header&text=NIKILSHEWON&fontSize=55&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=GAME%20DEVELOPER%20%7C%20SOFTWARE%20DEVELOPER&descAlignY=58&descSize=16" width="100%" />
 
-\<br/>
+<br/>
 
-\
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;Game+Development+Enthusiast;Building+Interactive+Experiences;Learning.+Creating.+Improving." alt="Typing SVG" />
 
+<br/><br/>
 
-\</div>
+<a href="https://github.com/Nikilshewon">
+<img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github"/>
+</a>
+
+</div>
+
+---
+
 
 ---
 
